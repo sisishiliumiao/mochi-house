@@ -1,0 +1,284 @@
+{
+  "ok": true,
+  "generatedAt": "2026-12-31T08:50:37.793Z",
+  "browser": "Microsoft Edge 159 (headless, CDP)",
+  "entry": "index.html",
+  "bytes": 275818,
+  "sha256": "45bcf066271708cc29c96ec1d8a0d137cb2b40e1012dff090eebf2d9f63c4204",
+  "check": "only 4:1; narrow screens fit the whole preview to the screen without stage or page horizontal scrolling",
+  "desktop": {
+    "viewBox": "0 0 1200 300",
+    "svgCount": 1,
+    "canvas": {
+      "left": 399,
+      "right": 1069,
+      "width": 670,
+      "height": 167.5,
+      "aspect": 4
+    },
+    "scene": {
+      "scrollWidth": 670,
+      "clientWidth": 670
+    },
+    "page": {
+      "scrollWidth": 1440,
+      "clientWidth": 1440
+    },
+    "bodyScrollWidth": 1440,
+    "tabs": [
+      "time",
+      "window",
+      "furniture",
+      "plant",
+      "rug",
+      "decor",
+      "cat"
+    ],
+    "formatSelector": false,
+    "stageMeta": "手机按屏宽显示整幅",
+    "hasPreviewCue": true,
+    "docHeight": 900,
+    "innerWidth": 1440,
+    "innerHeight": 900
+  },
+  "responsive": [
+    {
+      "width": 1366,
+      "height": 768,
+      "mobile": false,
+      "viewBox": "0 0 1200 300",
+      "svgCount": 1,
+      "canvas": {
+        "left": 373,
+        "right": 1019,
+        "width": 646,
+        "height": 161.5,
+        "aspect": 4
+      },
+      "scene": {
+        "scrollWidth": 646,
+        "clientWidth": 646
+      },
+      "page": {
+        "scrollWidth": 1366,
+        "clientWidth": 1366
+      },
+      "bodyScrollWidth": 1366,
+      "tabs": [
+        "time",
+        "window",
+        "furniture",
+        "plant",
+        "rug",
+        "decor",
+        "cat"
+      ],
+      "formatSelector": false,
+      "stageMeta": "手机按屏宽显示整幅",
+      "hasPreviewCue": true,
+      "docHeight": 768,
+      "innerWidth": 1366,
+      "innerHeight": 768,
+      "pass": true
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "mobile": false,
+      "viewBox": "0 0 1200 300",
+      "svgCount": 1,
+      "canvas": {
+        "left": 45.5,
+        "right": 963.5,
+        "width": 918,
+        "height": 229.5,
+        "aspect": 4
+      },
+      "scene": {
+        "scrollWidth": 918,
+        "clientWidth": 918
+      },
+      "page": {
+        "scrollWidth": 1009,
+        "clientWidth": 1009
+      },
+      "bodyScrollWidth": 1009,
+      "tabs": [
+        "time",
+        "window",
+        "furniture",
+        "plant",
+        "rug",
+        "decor",
+        "cat"
+      ],
+      "formatSelector": false,
+      "stageMeta": "手机按屏宽显示整幅",
+      "hasPreviewCue": true,
+      "docHeight": 1431,
+      "innerWidth": 1024,
+      "innerHeight": 768,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "mobile": false,
+      "viewBox": "0 0 1200 300",
+      "svgCount": 1,
+      "canvas": {
+        "left": 23,
+        "right": 730,
+        "width": 707,
+        "height": 176.75,
+        "aspect": 4
+      },
+      "scene": {
+        "scrollWidth": 707,
+        "clientWidth": 707
+      },
+      "page": {
+        "scrollWidth": 753,
+        "clientWidth": 753
+      },
+      "bodyScrollWidth": 753,
+      "tabs": [
+        "time",
+        "window",
+        "furniture",
+        "plant",
+        "rug",
+        "decor",
+        "cat"
+      ],
+      "formatSelector": false,
+      "stageMeta": "手机按屏宽显示整幅",
+      "hasPreviewCue": true,
+      "docHeight": 1882,
+      "innerWidth": 768,
+      "innerHeight": 1024,
+      "pass": true
+    },
+    {
+      "width": 560,
+      "height": 800,
+      "mobile": true,
+      "viewBox": "0 0 1200 300",
+      "svgCount": 1,
+      "canvas": {
+        "left": 18,
+        "right": 542,
+        "width": 524,
+        "height": 131,
+        "aspect": 4
+      },
+      "scene": {
+        "scrollWidth": 524,
+        "clientWidth": 524
+      },
+      "page": {
+        "scrollWidth": 560,
+        "clientWidth": 560
+      },
+      "bodyScrollWidth": 560,
+      "tabs": [
+        "time",
+        "window",
+        "furniture",
+        "plant",
+        "rug",
+        "decor",
+        "cat"
+      ],
+      "formatSelector": false,
+      "stageMeta": "手机按屏宽显示整幅",
+      "hasPreviewCue": true,
+      "docHeight": 1776,
+      "innerWidth": 560,
+      "innerHeight": 800,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "mobile": true,
+      "viewBox": "0 0 1200 300",
+      "svgCount": 1,
+      "canvas": {
+        "left": 18,
+        "right": 372,
+        "width": 354,
+        "height": 88.5,
+        "aspect": 4
+      },
+      "scene": {
+        "scrollWidth": 354,
+        "clientWidth": 354
+      },
+      "page": {
+        "scrollWidth": 390,
+        "clientWidth": 390
+      },
+      "bodyScrollWidth": 390,
+      "tabs": [
+        "time",
+        "window",
+        "furniture",
+        "plant",
+        "rug",
+        "decor",
+        "cat"
+      ],
+      "formatSelector": false,
+      "stageMeta": "手机按屏宽显示整幅",
+      "hasPreviewCue": true,
+      "docHeight": 1746,
+      "innerWidth": 390,
+      "innerHeight": 844,
+      "pass": true
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "mobile": true,
+      "viewBox": "0 0 1200 300",
+      "svgCount": 1,
+      "canvas": {
+        "left": 18,
+        "right": 302,
+        "width": 284,
+        "height": 71,
+        "aspect": 4
+      },
+      "scene": {
+        "scrollWidth": 284,
+        "clientWidth": 284
+      },
+      "page": {
+        "scrollWidth": 320,
+        "clientWidth": 320
+      },
+      "bodyScrollWidth": 320,
+      "tabs": [
+        "time",
+        "window",
+        "furniture",
+        "plant",
+        "rug",
+        "decor",
+        "cat"
+      ],
+      "formatSelector": false,
+      "stageMeta": "手机按屏宽显示整幅",
+      "hasPreviewCue": true,
+      "docHeight": 1773,
+      "innerWidth": 320,
+      "innerHeight": 568,
+      "pass": true
+    }
+  ],
+  "errors": [],
+  "requests": [
+    "file:///D:/%E4%B8%AA%E4%BA%BA%E6%96%87%E4%BB%B6/%E6%A8%A1%E5%9E%8B/100vibe/100vibe/%E7%8C%AB%E5%AE%85%E9%80%A0%E6%99%AF%E5%8F%B0/index.html"
+  ]
+}

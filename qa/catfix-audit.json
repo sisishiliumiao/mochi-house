@@ -1,0 +1,123 @@
+{
+  "ok": true,
+  "frames": 140,
+  "failures": [],
+  "solidReport": {
+    "white": {
+      "fills": [
+        "#000000",
+        "#08121F",
+        "#D4CCBF",
+        "#F4F1EC",
+        "#FFFFFF",
+        "#F0BDB7",
+        "#E2A4A0",
+        "#5C9CC0"
+      ],
+      "allowed": [
+        "#F4F1EC",
+        "#FFFFFF",
+        "#D4CCBF",
+        "#5C9CC0",
+        "#E2A4A0",
+        "#F0BDB7",
+        "#FFFFFF",
+        "#000000",
+        "#08121F"
+      ],
+      "forbiddenUsed": []
+    },
+    "black": {
+      "fills": [
+        "#000000",
+        "#08121F",
+        "#191E26",
+        "#303642",
+        "#6A7587",
+        "#8A6E78",
+        "#806A70",
+        "#F7C75C",
+        "#FFFFFF"
+      ],
+      "allowed": [
+        "#303642",
+        "#6A7587",
+        "#191E26",
+        "#F7C75C",
+        "#806A70",
+        "#8A6E78",
+        "#FFFFFF",
+        "#000000",
+        "#08121F"
+      ],
+      "forbiddenUsed": []
+    },
+    "blue": {
+      "fills": [
+        "#000000",
+        "#08121F",
+        "#5C6E83",
+        "#7B8CA0",
+        "#9FB1C4",
+        "#A8929B",
+        "#8B7988",
+        "#DF9B4D",
+        "#FFFFFF"
+      ],
+      "allowed": [
+        "#7B8CA0",
+        "#9FB1C4",
+        "#5C6E83",
+        "#DF9B4D",
+        "#8B7988",
+        "#A8929B",
+        "#FFFFFF",
+        "#000000",
+        "#08121F"
+      ],
+      "forbiddenUsed": []
+    }
+  },
+  "creamRects": {
+    "orange": 9,
+    "orangeWhite": 16,
+    "tuxedo": 9,
+    "calico": 9,
+    "white": 10,
+    "black": 0,
+    "blue": 0,
+    "grey": 9,
+    "cream": 9,
+    "tabby": 9
+  },
+  "overlap": [
+    {
+      "angle": -5,
+      "overlapX": 6.493063532434952,
+      "overlapY": 19.7655804652605
+    },
+    {
+      "angle": 0,
+      "overlapX": 5,
+      "overlapY": 18
+    },
+    {
+      "angle": 5,
+      "overlapX": 5.534350362210713,
+      "overlapY": 17.673842639316696
+    }
+  ],
+  "chinRemoved": true,
+  "engines": {
+    "catHeadParts": "function",
+    "catMarkup": "function",
+    "newCat": false
+  },
+  "orangeWhiteDiffers": true,
+  "orangeCreamRects": 11,
+  "orangeWhiteCreamRects": 17,
+  "thumbOrangeCream": 2,
+  "thumbOrangeWhiteCream": 4,
+  "thumbnailDiffers": true,
+  "errors": []
+}

@@ -1,0 +1,58 @@
+{
+  "ok": true,
+  "url": "file:///D:/%E4%B8%AA%E4%BA%BA%E6%96%87%E4%BB%B6/%E6%A8%A1%E5%9E%8B/100vibe/100vibe/%E7%8C%AB%E5%AE%85%E9%80%A0%E6%99%AF%E5%8F%B0/index.html",
+  "generatedAt": "2026-12-31T08:21:18.103Z",
+  "browser": "Microsoft Edge 159 (headless, CDP)",
+  "validation": "free positioning for furniture/rug/decor, multi-select wall decor, cat-colored portrait from avatar data, legacy migration, SVG/GIF export, responsive",
+  "results": [
+    {
+      "step": "01 加载新版：7 标签、自由坐标、墙饰数组，旧的左右中控件已移除",
+      "ms": 268
+    },
+    {
+      "step": "02 墙饰多选、逐件配色、移除与至少保留一件",
+      "ms": 3728
+    },
+    {
+      "step": "03 猫咪画像复用当前猫头：十种毛色逐一对应，UI 切换同步",
+      "ms": 375
+    },
+    {
+      "step": "04 家具：最多三件，拖动与方向键自由定位",
+      "ms": 1434
+    },
+    {
+      "step": "05 地毯：沿地面自由拖动，打盹猫咪跟着地毯位置",
+      "ms": 1267
+    },
+    {
+      "step": "06 墙饰：二维拖动、方向键微调、窗户避让与移窗自动让位",
+      "ms": 2596
+    },
+    {
+      "step": "07 四套灵感配方与随机搭配：数组结构、双墙饰样例、画色跟随、窗饰不冲突",
+      "ms": 2428
+    },
+    {
+      "step": "08 旧存档迁移：单墙饰对象、家具/地毯旧 slot 变成数组与自由坐标",
+      "ms": 745
+    },
+    {
+      "step": "09 SVG：多墙饰与当前猫色画像进入导出，复制与下载一致",
+      "ms": 1279
+    },
+    {
+      "step": "10 GIF：多墙饰状态导出 800×200、100 帧、10 秒循环",
+      "ms": 2405
+    },
+    {
+      "step": "11 持久化：刷新后多墙饰、猫色和拖动位置保留",
+      "ms": 293
+    },
+    {
+      "step": "12 帮助文本、六档响应式与离线无错误",
+      "ms": 2701
+    }
+  ],
+  "errors": []
+}

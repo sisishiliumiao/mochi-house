@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#111827">
+  <title>猫宅造景台 · Catloft Studio</title>
+  <meta name="description" content="一间可以自己布置的宽画幅像素猫宅：选择时段、窗形、多件家具、绿植、地毯、墙饰和猫咪，手机也按屏宽完整显示 4:1 预览，实时预览循环动画，离线导出 GIF 与 SVG。">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='9' fill='%2317202d'/%3E%3Cpath d='M7 13l1-8 8 5h4l8-5 1 8v8c0 8-5 12-11 12S7 29 7 21z' fill='%23f1b466'/%3E%3Crect x='11' y='18' width='3' height='3' fill='%2317202d'/%3E%3Crect x='22' y='18' width='3' height='3' fill='%2317202d'/%3E%3Crect x='16' y='23' width='4' height='2' fill='%23fff3df'/%3E%3C/svg%3E">
+  <style>/*__INLINE_CSS__*/</style>
+</head>
+<body>
+  <a class="skip-link" href="#configPanel">跳到搭配选项</a>
+  <div class="page-backdrop" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 36 36" shape-rendering="crispEdges" focusable="false">
+          <rect x="4" y="5" width="8" height="10" fill="#F1B466"/><rect x="24" y="5" width="8" height="10" fill="#F1B466"/>
+          <rect x="6" y="8" width="4" height="6" fill="#C9705F"/><rect x="26" y="8" width="4" height="6" fill="#C9705F"/>
+          <rect x="4" y="13" width="28" height="17" fill="#F1B466"/><rect x="10" y="11" width="16" height="4" fill="#F1B466"/>
+          <rect x="9" y="20" width="4" height="4" fill="#17283D"/><rect x="23" y="20" width="4" height="4" fill="#17283D"/>
+          <rect x="15" y="25" width="6" height="3" fill="#F7E7D2"/><rect x="17" y="23" width="2" height="2" fill="#B5634A"/>
+        </svg>
+      </span>
+      <span class="brand-copy">
+        <strong>猫宅造景台</strong>
+        <small>CATLOFT STUDIO</small>
+      </span>
+    </div>
+    <div class="topbar-note">
+      <span class="edition-pill">PIXEL ROOM PLAYGROUND</span>
+      <span>把一只猫的日常，摆成你喜欢的样子。</span>
+    </div>
+    <div class="topbar-actions">
+      <button type="button" class="top-button" id="helpButton">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.6 2.6 0 1 1 4.2 2c-1 .7-1.7 1.3-1.7 2.5"/><path d="M12 17h.01"/></svg>
+        <span>使用说明</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="workspace">
+    <!-- ───────────────────────── Builder ───────────────────────── -->
+    <aside class="panel config-panel" id="configPanel" aria-label="造景选项">
+      <div class="panel-head config-head">
+        <div>
+          <span class="eyebrow">ROOM BUILDER / 01</span>
+          <div class="title-row">
+            <h2>布置你的小屋</h2>
+            <span class="vol-tag">VOL. 01</span>
+          </div>
+          <p>慢慢挑，把喜欢的角落都搬进来。</p>
+        </div>
+        <button type="button" class="ghost-button" id="resetButton" title="恢复默认搭配">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
+          <span>重置</span>
+        </button>
+      </div>
+
+      <div class="config-tabs" role="tablist" aria-label="造景模块">
+        <button type="button" class="config-tab is-active" id="tab-time" data-tab="time" role="tab" aria-selected="true" aria-controls="panel-time" tabindex="0"><span>01</span>时光</button>
+        <button type="button" class="config-tab" id="tab-window" data-tab="window" role="tab" aria-selected="false" aria-controls="panel-window" tabindex="-1"><span>02</span>窗户</button>
+        <button type="button" class="config-tab" id="tab-furniture" data-tab="furniture" role="tab" aria-selected="false" aria-controls="panel-furniture" tabindex="-1"><span>03</span>家具</button>
+        <button type="button" class="config-tab" id="tab-plant" data-tab="plant" role="tab" aria-selected="false" aria-controls="panel-plant" tabindex="-1"><span>04</span>绿植</button>
+        <button type="button" class="config-tab" id="tab-rug" data-tab="rug" role="tab" aria-selected="false" aria-controls="panel-rug" tabindex="-1"><span>05</span>地毯</button>
+        <button type="button" class="config-tab" id="tab-decor" data-tab="decor" role="tab" aria-selected="false" aria-controls="panel-decor" tabindex="-1"><span>06</span>墙饰</button>
+        <button type="button" class="config-tab" id="tab-cat" data-tab="cat" role="tab" aria-selected="false" aria-controls="panel-cat" tabindex="-1"><span>07</span>猫咪</button>
+      </div>
+
+      <div class="panel-scroll config-scroll" id="configScroll">
+        <section class="module-panel" id="panel-time" data-panel="time" role="tabpanel" aria-labelledby="tab-time">
+          <div class="section-lead">
+            <span class="step-index">01</span>
+            <div><h3>先选一个时刻</h3><p>光线和天气，会一起给房间换一种心情。</p></div>
+          </div>
+          <div class="theme-grid" id="themeGrid"></div>
+        </section>
+
+        <section class="module-panel" id="panel-window" data-panel="window" role="tabpanel" aria-labelledby="tab-window" hidden>
+          <div class="section-lead">
+            <span class="step-index">02</span>
+            <div><h3>挑一扇喜欢的窗</h3><p>换一种形状，也换一种看天空的方式。</p></div>
+          </div>
+          <div class="shape-grid" id="shapeGrid"></div>
+          <div class="control-block">
+            <div class="control-head"><span>窗框颜色</span><output id="frameValue"></output></div>
+            <div class="swatches" id="frameSwatches" role="group" aria-label="窗框颜色"></div>
+          </div>
+          <div class="control-block">
+            <div class="control-head"><span>摆放位置</span><output id="windowSlotValue"></output></div>
+            <div class="segmented" id="windowSlots" role="group" aria-label="窗户摆放位置"></div>
+          </div>
+        </section>
+
+        <section class="module-panel" id="panel-furniture" data-panel="furniture" role="tabpanel" aria-labelledby="tab-furniture" hidden>
+          <div class="section-lead">
+            <span class="step-index">03</span>
+            <div><h3>把喜欢的家具都搬进来</h3><p>单选或多选都行，最多 3 件；每件都能单独换色，并在画面上自由拖动。</p></div>
+          </div>
+          <div class="item-grid" id="furnitureGrid"></div>
+          <div class="control-block">
+            <div class="control-head"><span>已选与摆放</span><output id="furnitureCountValue"></output></div>
+            <div class="placed-list" id="furniturePlaced"></div>
+          </div>
+          <p class="inline-note">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v20M2 12h20"/><path d="m9 5 3-3 3 3M9 19l3 3 3-3M5 9l-3 3 3 3M19 9l3 3-3 3"/></svg>
+            在画面中左右拖动家具即可换位置；选中后也可以用方向键微调，按住 Shift 走得更快。
+          </p>
+        </section>
+
+        <section class="module-panel" id="panel-plant" data-panel="plant" role="tabpanel" aria-labelledby="tab-plant" hidden>
+          <div class="section-lead">
+            <span class="step-index">04</span>
+            <div><h3>养一盆喜欢的绿植</h3><p>一点点绿色，让房间开始呼吸。</p></div>
+          </div>
+          <div class="item-grid" id="plantGrid"></div>
+          <div class="control-block">
+            <div class="control-head"><span>花盆颜色</span><output id="plantPaletteValue"></output></div>
+            <div class="swatches" id="plantSwatches" role="group" aria-label="花盆颜色"></div>
+          </div>
+          <div class="control-block">
+            <div class="control-head"><span>摆放位置</span><output id="plantSlotValue"></output></div>
+            <div class="segmented" id="plantSlots" role="group" aria-label="绿植摆放位置"></div>
+          </div>
+        </section>
+
+        <section class="module-panel" id="panel-rug" data-panel="rug" role="tabpanel" aria-labelledby="tab-rug" hidden>
+          <div class="section-lead">
+            <span class="step-index">05</span>
+            <div><h3>铺一张喜欢的地毯</h3><p>换个纹样和颜色，再在画面里左右拖到喜欢的位置。</p></div>
+          </div>
+          <div class="item-grid rug-grid" id="rugGrid"></div>
+          <div class="control-block">
+            <div class="control-head"><span>地毯配色</span><output id="rugPaletteValue"></output></div>
+            <div class="swatches" id="rugSwatches" role="group" aria-label="地毯配色"></div>
+          </div>
+          <p class="inline-note">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16v10H4z"/><path d="M8 3v4M16 3v4M8 17v4M16 17v4"/></svg>
+            地毯可以沿地板左右自由拖动，不再限制左 / 中 / 右三个点；打盹的猫咪会跟着地毯走。
+          </p>
+        </section>
+
+        <section class="module-panel" id="panel-decor" data-panel="decor" role="tabpanel" aria-labelledby="tab-decor" hidden>
+          <div class="section-lead">
+            <span class="step-index">06</span>
+            <div><h3>往墙上挂点喜欢的</h3><p>可以同时挂多件；每件都能独立换框色，并拖动到墙面上的不同位置。</p></div>
+          </div>
+          <div class="item-grid decor-grid" id="decorGrid"></div>
+          <div class="control-block">
+            <div class="control-head"><span>已挂墙饰</span><output id="decorCountValue"></output></div>
+            <div class="placed-list" id="decorPlaced"></div>
+          </div>
+          <p class="inline-note">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v12H4z"/><path d="m6 15 4-5 3 3 2-2 3 4"/><path d="M8 3v2M16 3v2"/></svg>
+            每件墙饰都能单独换框色、拖动或移除。猫咪画像会跟随当前猫咪的毛色和猫头；空墙上可自由挂放，但不能盖住窗户，移动窗户时被挡住的墙饰会自动让开。
+          </p>
+        </section>
+
+        <section class="module-panel" id="panel-cat" data-panel="cat" role="tabpanel" aria-labelledby="tab-cat" hidden>
+          <div class="section-lead">
+            <span class="step-index">07</span>
+            <div><h3>请一只猫回家</h3><p>十种毛色，从橘猫、三花到纯白、纯黑和蓝猫。</p></div>
+          </div>
+          <div class="coat-grid" id="coatGrid"></div>
+          <div class="control-block">
+            <div class="control-head"><span>今天想做什么</span><output id="poseValue"></output></div>
+            <div class="pose-grid" id="poseGrid" role="group" aria-label="猫咪姿态"></div>
+          </div>
+          <p class="inline-note">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21c3-2 8-5 8-11a5 5 0 0 0-8-4 5 5 0 0 0-8 4c0 6 5 9 8 11Z"/><path d="M9 11h.01M15 11h.01M10 15c1.2.8 2.8.8 4 0"/></svg>
+            小提示：点画面里的物件，也能直接翻到它的选项。
+          </p>
+        </section>
+      </div>
+
+      <div class="panel-foot">
+        <span class="save-state" id="saveState"><i></i>改动实时保存在本机</span>
+        <span class="foot-code">LOCAL ONLY</span>
+      </div>
+    </aside>
+
+    <!-- ────────────────────────── Stage ────────────────────────── -->
+    <section class="stage-panel" aria-label="实时预览">
+      <div class="stage-head">
+        <div>
+          <span class="eyebrow eyebrow--light">LIVE STAGE / 02</span>
+          <h1 id="stageTitle">夜晚的猫宅<span>.</span></h1>
+        </div>
+        <div class="stage-head-actions">
+          <span class="live-pill" id="livePill"><i></i><span id="liveLabel">实时预览</span></span>
+          <button type="button" class="stage-icon-button" id="randomButton" title="摇一套新搭配" aria-label="随机搭配">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 3h5v5"/><path d="M4 20 21 3"/><path d="M21 16v5h-5"/><path d="m15 15 6 6"/><path d="m4 4 5 5"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="stage-main">
+        <div class="scene-frame" id="sceneFrame">
+          <div class="scene-topbar">
+            <span class="scene-chip" id="sceneChip"><i></i>夜晚 · 22:30</span>
+            <span class="scene-canvas-size">1200 × 300 · 4:1 宽画幅</span>
+          </div>
+          <div class="scene-viewport">
+            <div class="scene-canvas" id="sceneCanvas" aria-label="可点击的猫宅实时预览"></div>
+            <div class="scene-vignette" aria-hidden="true"></div>
+          </div>
+        </div>
+
+        <div class="stage-tip" id="stageTip"></div>
+
+        <div class="transport" aria-label="预览播放控制">
+          <button type="button" class="play-button" id="playButton" aria-label="暂停预览" title="暂停预览"></button>
+          <div class="timeline-wrap">
+            <div class="timeline-meta"><span>循环预览</span><output class="time-readout" id="timeReadout">00.0 / 10.0 s</output></div>
+            <input class="timeline" id="timeline" type="range" min="0" max="10" step="0.01" value="0" aria-label="预览时间">
+          </div>
+          <button type="button" class="round-button" id="replayButton" aria-label="从头播放" title="从头播放">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
+          </button>
+        </div>
+
+        <div class="stage-meta">
+          <span><i class="meta-dot meta-dot--sage"></i>10 秒无缝循环</span>
+          <span><i class="meta-dot meta-dot--gold"></i>1200 × 300 · 4:1 宽画幅</span>
+          <span class="stage-meta-pan"><i class="meta-dot meta-dot--sage"></i>手机按屏宽显示整幅</span>
+          <span class="stage-meta-key"><kbd>Space</kbd> 播放 / 暂停</span>
+        </div>
+
+        <div class="preset-strip" aria-label="灵感配方">
+          <div class="preset-head">
+            <h2>没灵感？先套一套现成的</h2>
+            <span>QUICK RECIPES</span>
+          </div>
+          <div class="preset-list" id="presetList"></div>
+        </div>
+
+        <div class="render-overlay" id="renderOverlay" hidden>
+          <div class="render-box" role="status" aria-live="polite">
+            <span class="eyebrow eyebrow--light">RENDERING GIF</span>
+            <div class="render-paw" aria-hidden="true">
+              <svg viewBox="0 0 40 40" class="icon"><circle cx="11" cy="16" r="4"/><circle cx="20" cy="11" r="4"/><circle cx="29" cy="16" r="4"/><path d="M10 28c0-6 5-9 10-9s10 3 10 9c0 4-3 6-6 5l-4-2-4 2c-3 1-6-1-6-5Z"/></svg>
+            </div>
+            <h3 id="renderTitle">正在准备画布</h3>
+            <p id="renderDetail">先为这一帧挑选颜色…</p>
+            <div class="progress-track" id="renderProgressTrack" role="progressbar" aria-label="GIF 生成进度" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="renderProgress"></i></div>
+            <div class="render-foot">
+              <span id="renderPercent">0%</span>
+              <button type="button" class="text-button text-button--light" id="cancelRender">取消导出</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ────────────────────────── Export ───────────────────────── -->
+    <aside class="panel export-panel" id="exportPanel" aria-label="当前搭配与导出">
+      <div class="panel-head export-head">
+        <div>
+          <span class="eyebrow">TAKE IT HOME / 03</span>
+          <h2>把猫宅带回家<span>.</span></h2>
+          <p>带走会动的它，或带走源代码继续创作。</p>
+        </div>
+      </div>
+
+      <div class="panel-scroll export-scroll">
+        <section class="mix-card" aria-labelledby="mixTitle">
+          <div class="mix-head">
+            <h3 id="mixTitle">当前搭配</h3>
+            <span class="mix-dots" id="mixDots" aria-hidden="true"></span>
+          </div>
+          <ul class="mix-list" id="mixList"></ul>
+          <div class="placement-note" id="placementNote" hidden></div>
+        </section>
+
+        <section class="export-card gif-card" aria-labelledby="gifHeading">
+          <div class="card-head">
+            <span class="format-badge format-badge--gif">GIF</span>
+            <div><h3 id="gifHeading">循环动图</h3><p>发出去，让猫宅自己动起来。</p></div>
+          </div>
+          <div class="option-line">
+            <span class="field-label">画布</span>
+            <div class="chips chips--sizes" id="sizeChips" role="group" aria-label="GIF 画布尺寸"></div>
+          </div>
+          <div class="option-line">
+            <span class="field-label">流畅度</span>
+            <div class="chips chips--rates" id="rateChips" role="group" aria-label="GIF 流畅度"></div>
+          </div>
+          <div class="gif-facts" id="gifFacts"></div>
+          <button type="button" class="primary-button" id="downloadGifButton">
+            <span class="button-icon" id="gifButtonIcon">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+            </span>
+            <span class="button-copy"><strong id="gifButtonLabel">生成并下载 GIF</strong><small id="gifButtonSub">800 × 200 · 100 帧 · 10 秒</small></span>
+            <svg class="icon button-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+          </button>
+          <p class="micro-note">逐帧渲染需要一点时间，期间可以随时取消。</p>
+        </section>
+
+        <section class="export-card svg-card" aria-labelledby="svgHeading">
+          <div class="card-head">
+            <span class="format-badge format-badge--svg">SVG</span>
+            <div><h3 id="svgHeading">矢量动画源码</h3><p>原生 SVG + SMIL，改一改就能嵌进网页。</p></div>
+          </div>
+          <div class="code-peek" aria-hidden="true">
+            <span class="code-dots"><i></i><i></i><i></i></span>
+            <code>&lt;svg viewBox="0 0 1200 300"&gt;…</code>
+            <span class="code-size" id="svgSize">—</span>
+          </div>
+          <div class="svg-actions">
+            <button type="button" class="soft-button" id="copySvgButton">
+              <span class="button-icon" id="copyIcon"></span>
+              <span class="button-copy"><strong id="copyLabel">复制 SVG 代码</strong><small>可直接粘贴使用</small></span>
+            </button>
+            <button type="button" class="outline-button" id="downloadSvgButton">
+              <span class="button-icon" id="svgDownloadIcon"></span>
+              <span id="svgDownloadLabel">下载 SVG</span>
+            </button>
+          </div>
+          <button type="button" class="text-link" id="viewCodeButton">查看完整 SVG 代码 <span aria-hidden="true">→</span></button>
+        </section>
+
+        <p class="privacy-note">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+          全部在本机浏览器里完成，不会上传你的搭配或图片。
+        </p>
+      </div>
+    </aside>
+  </main>
+
+  <!-- ───────────────────────── Help dialog ───────────────────────── -->
+  <dialog class="modal" id="helpDialog" aria-labelledby="helpTitle">
+    <div class="modal-inner">
+      <div class="modal-top">
+        <span class="eyebrow">HOW IT WORKS</span>
+        <button type="button" class="modal-close" data-close-dialog aria-label="关闭使用说明">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
+      <h2 id="helpTitle">三步，搭好一间猫宅</h2>
+      <p class="modal-lead">不用安装，也不用登录。挑喜欢的，改一改，最后把会动的猫宅带走。</p>
+      <ol class="help-steps">
+        <li><span>01</span><div><strong>选一个时刻</strong><p>晴天、夕阳、夜晚、雨天和清晨，光线、天空和窗外风景都会跟着变。</p></div></li>
+        <li><span>02</span><div><strong>换窗、家具、绿植、地毯、墙饰和猫</strong><p>家具最多同时摆三件；墙饰也能一次挂多件，每件独立换色；猫咪画像会自动使用当前猫咪的毛色。家具、地毯和墙饰都可以直接在画面里拖动，也可以用方向键微调。也可以直接点画面里的物件，快速跳到对应模块。</p></div></li>
+        <li><span>03</span><div><strong>预览，然后下载</strong><p>在舞台上暂停、拖动时间轴看细节。满意后下载循环 GIF，或复制 / 下载原生 SVG 代码。</p></div></li>
+      </ol>
+      <div class="help-grid">
+        <div><h3>关于无缝循环</h3><p>舞台、GIF 和 SVG 共用同一套 10 秒时间线，所有动作的周期都能被 10 秒整除，所以首尾自然相接。</p></div>
+        <div><h3>关于拖动摆放</h3><p>家具沿地板左右拖动，地毯沿地面左右拖动，墙饰可以在空墙上上下左右移动；拖动后都可以用方向键微调。绿植和家具叠在一起时，“当前搭配”会提醒你；墙饰不会盖住窗户，移动窗户时被挡住的墙饰会自动让开。</p></div>
+        <div><h3>关于本地保存</h3><p>搭配和导出偏好只保存在当前浏览器的本机存储中。清理浏览器数据或更换设备后需要重新搭配。</p></div>
+        <div><h3>关于宽画幅</h3><p>房间、预览、GIF 和 SVG 都保持 1200 × 300 的 4:1 宽画幅，不会因为加了家具或地毯而改成方图。手机窄屏会按屏幕宽度完整显示整幅预览，不再需要左右拖动。</p></div>
+        <div><h3>小快捷键</h3><p>页面空白处按 <kbd>Space</kbd> 可以播放或暂停预览；方向键可以在七个模块标签之间移动。</p></div>
+      </div>
+      <div class="modal-actions">
+        <button type="button" class="primary-button primary-button--compact" data-close-dialog>知道了，开始造景</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- ───────────────────────── Code dialog ───────────────────────── -->
+  <dialog class="modal modal--code" id="codeDialog" aria-labelledby="codeTitle">
+    <div class="modal-inner">
+      <div class="modal-top">
+        <div>
+          <span class="eyebrow">SVG SOURCE</span>
+          <h2 id="codeTitle">完整 SVG 代码</h2>
+        </div>
+        <button type="button" class="modal-close" data-close-dialog aria-label="关闭代码预览">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
+      <p class="modal-lead">这是一段可以独立保存的动画 SVG：不依赖外部图片、字体或脚本，直接用浏览器打开就能循环播放。<span id="codeStats"></span></p>
+      <pre class="code-view" id="codeView" tabindex="0" aria-label="SVG 源代码"><code id="codeText"></code></pre>
+      <div class="modal-actions">
+        <button type="button" class="primary-button primary-button--compact" id="codeCopyButton">复制代码</button>
+        <button type="button" class="outline-button" id="codeDownloadButton">下载 SVG 文件</button>
+        <button type="button" class="text-button" data-close-dialog>关闭</button>
+      </div>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <noscript>
+    <div class="noscript">这个工作台需要启用 JavaScript 才能生成和导出猫宅。请允许 JavaScript 后刷新页面。</div>
+  </noscript>
+
+  <script>/*__INLINE_JS__*/</script>
+</body>
+</html>

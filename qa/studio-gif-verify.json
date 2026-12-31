@@ -1,0 +1,20 @@
+{
+  "file": ".\\qa\\studio-export.gif",
+  "frames": 100,
+  "size": [
+    800,
+    200
+  ],
+  "duration_ms": 10000,
+  "frame_durations_unique": [
+    100
+  ],
+  "loop": 0,
+  "first_frame_vs_later_percent_pixels_changed": {
+    "25": 4.21,
+    "49": 4.38,
+    "75": 4.21,
+    "99": 2.16
+  },
+  "approx_bytes": 2263652
+}
